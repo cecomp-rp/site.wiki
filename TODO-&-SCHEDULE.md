@@ -45,3 +45,6 @@ Pages structure
 Auth structure
 - Xavier: Make flowcharts
 
+Frontend
+- Miranda: Fazer as paginas base
+
