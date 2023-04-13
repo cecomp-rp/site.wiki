@@ -158,3 +158,11 @@ DELETE /api/transparency/:id
 
 
 #### | Auth
+
+---
+Notes:
+>- Use **JSON**!!!
+>- If json response has "error", it means that something went wrong.
+
+>- Page is from 0 to n (each one has 10 items).
+
