@@ -1,1 +1,1 @@
-#You can navigate to see the docs
+# You can navigate on the right to see the docs.
