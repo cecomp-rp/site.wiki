@@ -1,4 +1,4 @@
-### | Requirements
+# Requirements
 
 
 **External:**
@@ -26,7 +26,7 @@ npm i @angular/cli -g
 
 
 
-### | Installation
+# Installation
 
 **Copy repository:**
 ~~~
@@ -57,7 +57,7 @@ Or, if you are using Linux:
 npm run build-front-linux
 ~~~
 
-### | Configuration
+# Configuration
 
 **SSL config:**
 
@@ -103,7 +103,7 @@ In order to run in **production**:
 
 
 
-### | Run
+# Run
 
 *For **localhost***
 ~~~
