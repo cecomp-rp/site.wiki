@@ -1,1 +1,1 @@
-Welcome to the site wiki!
+Welcome to CEComp's site docs!
