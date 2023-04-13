@@ -1,4 +1,4 @@
-### | News
+# News
 
 **Get all news:**
 GET /api/news/ ?page=
@@ -30,7 +30,7 @@ DELETE /api/news/:id
 >- output: none
 >- access level: 10
 
-### | Contact Form
+# Contact Form
 
 **Get all contact forms**
 GET /api/contact/ ?page= ?seen= 
@@ -58,7 +58,7 @@ DELETE /api/contact/:id
 
 > Note: content in forms will be different for each form_class.
 
-### | Polls
+# Polls
 
 **Get all polls**
 GET /api/polls/ ?page= ?active=
@@ -104,7 +104,7 @@ DELETE /api/polls/vote/:id
 
 >- If polls date is over, you can't vote and "votes" for each option will be returned.
 
-### | Certificates
+# Certificates
 
 **Get certificates by id**
 GET /api/certificates/id/:id
@@ -130,7 +130,7 @@ DELETE /api/certificates/:id
 >- output: none
 >- access level: 10
 
-### | Transparency
+# Transparency
 
 **Get all transparency items**
 GET /api/transparency/ ?page=
@@ -157,7 +157,7 @@ DELETE /api/transparency/:id
 >- access level: 10
 
 
-### | Auth
+# Auth
 
 ---
 Notes:
