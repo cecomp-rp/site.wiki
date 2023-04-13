@@ -35,31 +35,30 @@
 >- Login (access level 10) required.
 
 # Flowchart
+
 ```mermaid
-%%{ init: { 'flowchart': { 'curve': 'bump' } } }%%
+%%{init: {"flowchart": {"defaultRenderer": "elk"}} }%%
 flowchart BT
-subgraph HOME
-n[Notícias]
-l[Logout]
-end 
 
-ca[Calendário] 
-c[Contato]
-lo[Loja] 
-a[Sobre] 
+    subgraph Homepage
+    store
+    calendar   
+    about
+    contact
+    end
+    
+    certificates<-.level 0 required .->Homepage
+    transparency<-.level 1 required.->Homepage
+    polls<-. level 1 required .-> Homepage
+    c{{console}} <== level 10 required ==>Homepage
 
-subgraph Privado
-ce[Certificações] 
-tt[Transparência]
-V[Votação] 
-end
+    Homepage <-. Redirect .-> L[[Login]]
 
-ca --> HOME
-c --> HOME
-lo --> HOME
-a --> HOME
-ce -.-> HOME
-tt -.-> HOME
-V -.-> HOME
-
+    %% Colorgrading
+    style Homepage fill:#5e39e5
+    style L fill:#236d7a,stroke:#333,stroke-width:4px
+    style certificates fill:#305b35,stroke:#333,stroke-width:4px
+    style transparency fill:#845600,stroke:#333,stroke-width:4px
+    style polls fill:#845600,stroke:#333,stroke-width:4px
+    style c fill:#a6281c,stroke:#333,stroke-width:4px
 ```
