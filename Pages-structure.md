@@ -35,7 +35,7 @@
 >- Login (access level 10) required.
 
 # Flowchart
-
+```mermaid
 %%{ init: { 'flowchart': { 'curve': 'bump' } } }%%
 flowchart TB
 
@@ -57,3 +57,4 @@ flowchart TB
     end
     
     extrator.py -. Dados Diagnósticos .-> log_Diretório.txt
+```
