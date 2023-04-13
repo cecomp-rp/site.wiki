@@ -1,7 +1,7 @@
-#### | Requirements
+### | Requirements
 
 
-##### **External:**
+**External:**
 >- NodeJS: https://nodejs.org/en/ (LTS version)
 >- Git:    https://git-scm.com/downloads *(of course...)*
 >- MongoDB: https://www.mongodb.com/download-center/community
@@ -16,7 +16,7 @@ git --version
 ~~~
 
 
-##### **Global NPM modules:**
+**Global NPM modules:**
 ~~~
 npm i nodemon -g
 npm i env-cmd -g
@@ -26,21 +26,21 @@ npm i @angular/cli -g
 
 
 
-#### | Installation
+### | Installation
 
-##### **Copy repository:**
+**Copy repository:**
 ~~~
 git clone https://github.com/cecomp-rp/site
 ~~~
 
 >*Note: Run all commands from the created folder 'cecomp-site' where package.json is located, not 'src'.*
 
-##### **Install dependencies:**
+**Install dependencies:**
 ~~~
 npm i
 ~~~
 
-##### **Frontend:**
+**Frontend:**
 
 In any case:
 >1. Create a folder called 'static'.
@@ -57,9 +57,9 @@ Or, if you are using Linux:
 npm run build-front-linux
 ~~~
 
-#### | Configuration
+### | Configuration
 
-##### **SSL config:**
+**SSL config:**
 
 In order to run in **localhost**:
 >1. Create a folder called 'ssl'.
@@ -72,9 +72,9 @@ In order to run in **production**:
 
 
 
-##### **Environment variables:**
+**Environment variables:**
 
-For **localhost**:
+*For **localhost***
 >1. Create a folder called 'config'.
 >2. Create a file called 'dev.env' inside 'config'.
 >3. Add the following variables:
@@ -86,7 +86,7 @@ For **localhost**:
 >*Note: Default values included.*
 
 
-For **production**:
+*For **production***
 >1. Create a folder called 'config'.
 >2. Create a file called 'prod.env' inside 'config'.
 >3. Add the following variables:
@@ -98,24 +98,24 @@ For **production**:
 
 >*Note: Default values included.*
 
-For **production (alternative)**:
+*For **production (alternative)***
 >1. Set your variables in the environment :).
 
 
 
-#### | Run
+### | Run
 
-For **localhost**:
+*For **localhost***
 ~~~
 npm run dev
 ~~~
 
-For **production**:
+*For **production***
 ~~~
 npm run prod
 ~~~
 
-For **production (alternative)**:
+*For **production (alternative)***
 ~~~
 npm start
 ~~~
