@@ -37,24 +37,29 @@
 # Flowchart
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'bump' } } }%%
-flowchart TB
+flowchart BT
+subgraph HOME
+n[Notícias]
+l[Logout]
+end 
 
-    inputs[[Execução]]
-    inputs -.-> dir[(Diretório com imagens)]
-    inputs -. Label & Parâmetros .-> pr([PyRadiomics])
-    inputs -. Dados adicionais .-> br([Brilho & Contraste])
-    dir --> pp{{Pré-Processamento}}
-    br --> pp
+ca[Calendário] 
+c[Contato]
+lo[Loja] 
+a[Sobre] 
 
-    subgraph extrator.py
-        pp == Imagens Tratadas ==> dim(Volumetrização)
-        dim == Novo Volume ==> pr    
-    end
-    
-    subgraph Resultados
-    pr -- Características extraídas --> Diretório_features.csv
-    log_Diretório.txt
-    end
-    
-    extrator.py -. Dados Diagnósticos .-> log_Diretório.txt
+subgraph Privado
+ce[Certificações] 
+tt[Transparência]
+V[Votação] 
+end
+
+ca --> HOME
+c --> HOME
+lo --> HOME
+a --> HOME
+ce -.-> HOME
+tt -.-> HOME
+V -.-> HOME
+
 ```
