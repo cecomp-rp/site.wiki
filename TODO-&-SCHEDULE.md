@@ -42,3 +42,6 @@ Endpoints
 Pages structure
 - Xavier: Make flowcharts
 
+Auth structure
+- Xavier: Make flowcharts
+
