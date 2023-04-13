@@ -1,4 +1,5 @@
-**Access levels:**
+### | Access levels
+
 - none: Not logged
 - 0: Logged but not verified (default)
 - 1: Verified BCC member
