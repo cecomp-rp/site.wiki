@@ -1,4 +1,4 @@
-### | User
+# User
 >- name: String
 >- nick: String
 >- email: String //Required
@@ -12,20 +12,20 @@
 >- - ip: String
 >- ]
 
-### | News
+# News
 >- title: String //Required
 >- subtitle: String 
 >- content: String //Required
 >- author_id: String //Required
 
-### | ContactForm
+# ContactForm
 >- subject: String //Required
 >- content: String //Required
 >- form_class: String //Required
 >- user_id: String
 >- seen: Boolean
 
-### | Poll
+# Poll
 >- title: String //Required
 >- content: String //Required
 >- start_date: Date //Required
@@ -36,15 +36,15 @@
 >- - votes: Number
 >- ]
 
-### | PollVote
+# PollVote
 >- user_id: String //Required
 >- poll_id: String //Required
 
-### | Certificate
+# Certificate
 >- user_email: String //Required
 >- content: String //Required
 
-### | Transparency
+# Transparency
 >- title: String //Required
 >- desc: String
 >- value: Decimal128 
