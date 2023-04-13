@@ -48,3 +48,17 @@ Auth structure
 Frontend
 - Miranda: Fazer as paginas base
 
+Mais alguns a organizar
+1. Adicionar /account
+2. Colocar as funções e utlidades que terão em cada página
+3. Consertar formatação do README
+4. Criar o /app
+5. Criar o /login
+6. Fazer as coisas do TODO do readme
+7. Criar o /error e seu endpoint
+8. Easter egg do 404 (joguinho)
+9. Lista de apps do site (server minecraft, xuxulo)
+10. Automatizar postagens nas redes sociais
+11. Planejar e executar endpoints
+
+
