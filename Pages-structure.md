@@ -20,19 +20,23 @@
 
 **/cerficates**
 (Certificates page)
->- Login (access level 0) required.
+>- Login required (permission: 'default').
+
+**/account**
+(Account settings page)
+>- Login required (permission: 'default').
 
 **/transparency**
 (Transparency page)
->- Login (access level 1) required.
+>- Login required (permission: 'bcc').
 
 **/polls**
 (Polls page)
->- Login (access level 1) required.
+>- Login required (permission: 'bcc').
 
 **/console**
 (Console page)
->- Login (access level 10) required.
+>- Login required (permission: 'admin').
 
 # Flowchart
 
