@@ -4,31 +4,31 @@
 GET /api/news/ ?page=
 >- input: none
 >- output: Array of news [title, subtitle, content, author_nick, created_at, updated_at]
->- access level: none
+>- permissions: none
 
 **Get news by id:**
 GET /api/news/:id
 >- input: none
 >- output: News [title, subtitle, content, author_nick, created_at, updated_at]
->- access level: none
+>- permissions: none
 
 **Create news:**
 POST /api/news
 >- input: News [title, subtitle, content]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Update news by id:**
 PATCH /api/news/:id
 >- input: News [title, subtitle, content]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Delete news by id:**
 DELETE /api/news/:id
 >- input: none
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 # Contact Form
 
@@ -36,25 +36,25 @@ DELETE /api/news/:id
 GET /api/contact/ ?page= ?seen= 
 >- input: none
 >- output: Array of ContactForm [subject, content, form_class, user_email /if exists/, created_at, updated_at]
->- access level: 10
+>- permissions: 'admin'
 
 **Get contact form by id**
 GET /api/contact/:id
 >- input: none
 >- output: ContactForm [subject, content, form_class, user_email /if exists/, created_at, updated_at]
->- access level: 10
+>- permissions: 'admin'
 
 **Create contact form**
 POST /api/contact
 >- input: ContactForm [subject, content, form_class]
 >- output: none
->- access level: none
+>- permissions: none
 
 **Delete contact form by id**
 DELETE /api/contact/:id
 >- input: none
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 > Note: content in forms will be different for each form_class.
 
@@ -64,43 +64,43 @@ DELETE /api/contact/:id
 GET /api/polls/ ?page= ?active=
 >- input: none
 >- output: Array of Poll [title, content, start_date, end_date, created_at, updated_at]
->- access level: 1
+>- permissions: 'bcc'
 
 **Get poll by id**
 GET /api/polls/:id
 >- input: none
 >- output: Poll [title, content, start_date, end_date, created_at, updated_at]
->- access level: 1
+>- permissions: 'bcc'
 
 **Create poll**
 POST /api/polls
 >- input: Poll [title, content, start_date, end_date, options]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Update poll by id**
 PATCH /api/polls/:id
 >- input: Poll [title, content, start_date, end_date, options]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Delete poll by id**
 DELETE /api/polls/:id
 >- input: none
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Vote in poll**
 POST /api/polls/vote/:id
 >- input: option_number
 >- output: none
->- access level: 1
+>- permissions: 'bcc'
 
 **Unvote in poll**
 DELETE /api/polls/vote/:id
 >- input: none
 >- output: none
->- access level: 1
+>- permissions: 'bcc'
 
 >- If polls date is over, you can't vote and "votes" for each option will be returned.
 
@@ -110,25 +110,25 @@ DELETE /api/polls/vote/:id
 GET /api/certificates/id/:id
 >- input: none
 >- output: Certificate [content, certificate_id, created_at, updated_at]
->- access level: 0
+>- permissions: 'default'
 
 **Get certificates by user email**
 GET /api/certificates/email/:email ?page=
 >- input: none
 >- output: Array of Certificate [content, certificate_id, created_at, updated_at]
->- access level: (0 & (1 if email is the same as the logged user)) OR 10
+>- permissions: ('default' if email is the same as the logged user) OR ('bcc' if email is the same as the logged user) OR 'admin'
 
 **Create certificate**
 POST /api/certificates
 >- input: Certificate [user_email, content]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Delete certificate by id**
 DELETE /api/certificates/:id
 >- input: none
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 # Transparency
 
@@ -136,25 +136,25 @@ DELETE /api/certificates/:id
 GET /api/transparency/ ?page=
 >- input: none
 >- output: Array of Transparency [title, desc, value, created_at, updated_at, date, item_id]
->- access level: 1
+>- permissions: 'bcc'
 
 **Get transparency summary**
 GET /api/transparency/summary
 >- input: none
 >- output: [cash_total...]
->- access level: 1
+>- permissions: 'bcc'
 
 **Create transparency item**
 POST /api/transparency/
 >- input: Transparency [title, desc, value, date]
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 **Delete transparency item**
 DELETE /api/transparency/:id
 >- input: none
 >- output: none
->- access level: 10
+>- permissions: 'admin'
 
 
 # Auth
