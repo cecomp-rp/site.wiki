@@ -20,3 +20,7 @@ Roles are stored as an array of strings.
 
 **'admin'**
 >- Have all the rights.
+
+# Permissions
+
+In the future, every role will have its own permissions for each app ;)
