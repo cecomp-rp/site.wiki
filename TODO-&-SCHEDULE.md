@@ -60,5 +60,6 @@ Mais alguns a organizar
 9. Lista de apps do site (server minecraft, xuxulo)
 10. Automatizar postagens nas redes sociais
 11. Planejar e executar endpoints
+12. Roles e Permissions
 
 
