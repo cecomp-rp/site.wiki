@@ -4,7 +4,7 @@
 - logged (has token in session)
 
 
-# Permissions
+# Roles
 
 Permissions are stored as an array of strings.
 ['bcc', 'admin'...]
@@ -17,7 +17,6 @@ Permissions are stored as an array of strings.
 
 **'bcc'** 
 >- Have usp.br email and is verified to be a BCC member.
-
 
 **'admin'**
 >- Have all the rights.
