@@ -2,7 +2,7 @@
 >- name: String
 >- nick: String
 >- email: String //Required
->- access_level: Number
+>- access_level: ['default', ...]
 >- googleId: String
 >- profilePic: String
 >- tokens: [
