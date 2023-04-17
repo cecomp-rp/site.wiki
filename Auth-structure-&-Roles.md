@@ -6,7 +6,7 @@
 
 # Roles
 
-Permissions are stored as an array of strings.
+Roles are stored as an array of strings.
 ['bcc', 'admin'...]
 
 **'default'** 
