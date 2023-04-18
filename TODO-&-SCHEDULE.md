@@ -62,6 +62,6 @@ Mais alguns a organizar
 11. Planejar e executar endpoints
 12. Roles e Permissions
 13. Add 'npm i' no run.sh (server)
-14. Resolver o problema do ssl com www
+14. Resolver o problema do ssl com www (é o certificado)
 
 
